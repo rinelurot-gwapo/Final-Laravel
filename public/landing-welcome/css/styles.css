@@ -1,0 +1,73 @@
+/* Minimal CSS for Marvelous Landing Page - Sky Blue Theme */
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  font-family: 'Lato', Arial, sans-serif;
+  background-image: url(../assets/img/1600w-eQ6pipM6j8k.webp);
+}
+
+.masthead {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.text-white {
+  color: #fff;
+}
+
+h1 {
+  font-size: 70px;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  letter-spacing: 2px;
+  text-shadow: 5px 5px 10px rgba(0,0,0,1);
+}
+
+.button-row {
+  display: flex;
+  gap: 2.5rem;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.btn {
+  padding: 0.85rem 2.5rem;
+  font-size: 30px;
+  font-weight: 600;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(90deg, #53a8e6 0%, #7ed6fc 100%);
+  color: #fff;
+  box-shadow: 0 4px 16px rgba(83,168,230,0.18);
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+  outline: none;
+  text-shadow: 4px 4px 8px rgba(0,0,0,0.12);
+  
+}
+
+.btn:hover, .btn:focus {
+  background: linear-gradient(90deg, #7ed6fc 0%, #53a8e6 100%);
+  transform: translateY(-2px) scale(1.04);
+}
+
+
+
+@media (max-width: 600px) {
+  h1 {
+    font-size: 1.5rem;
+  }
+  .button-row {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  .btn {
+    width: 100%;
+    font-size: 1rem;
+    padding: 0.7rem 0;
+  }
+}
